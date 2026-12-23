@@ -1,7 +1,8 @@
 name: Regenerate lockfile
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [chore/lockfile]
 
 permissions:
   contents: write
